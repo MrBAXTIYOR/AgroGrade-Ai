@@ -1,0 +1,24 @@
+{
+  "target_size": [
+    256,
+    256
+  ],
+  "aspect_ratio": "preserved",
+  "padding": "centered black",
+  "resize": "PIL Image.Resampling.LANCZOS",
+  "tensor": "float32 RGB CHW divided by 255",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "training_augmentation": null,
+  "validation_inference_augmentation": null
+}

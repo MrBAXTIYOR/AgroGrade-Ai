@@ -1,0 +1,127 @@
+image_path,fruit_actual,fruit_predicted,quality_actual,quality_predicted,manual_review_reasons
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728125234.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200728131743.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200730132355.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200728131119.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200729173304_01.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Orange_Good/IMG20200728190609.jpg,orange,orange,good,mixed,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Banana/IMG20200730132626_01.jpg,banana,banana,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728142653.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Banana_Bad/IMG20200729190329_01.jpg,banana,banana,bad,mixed,Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Lime_Bad/IMG_7026.JPG,lime,lime,bad,mixed,Model misclassification; review original image and annotation.
+data/Good Quality_Fruits/Orange_Good/IMG20200728135658.jpg,orange,orange,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728183112.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130241.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172056.jpg,lime,lime,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Orange/IMG20200728131205.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200728190301.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Guava_Good/20190813_130739.jpg,guava,apple,good,good,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Apple/IMG20200728130348.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200729183123.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200728131503.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200728185143.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200730132517.jpg,banana,banana,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Guava/IMG20200728185204.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130122.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728125207_01.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Guava_Bad/IMG20200728184739.jpg,guava,lime,bad,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Banana/IMG20200730132531_01.jpg,banana,banana,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Good Quality_Fruits/Apple_Good/20190809_161509.jpg,apple,pomegranate,good,good,Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_172544_1.jpg,apple,pomegranate,bad,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Guava/IMG20200728131718.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130120.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200729190054.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172125_01.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200729175023_01.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172103_01.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728124743.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728183053_01.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200728130917.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200729190052.jpg,banana,banana,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Apple/IMG20200728130607.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200728130959.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Banana_Good/IMG20200730132213.jpg,banana,banana,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Apple/IMG20200728130544_01.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728124954.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200729173300.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728125250.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Apple_Good/IMG20200728174142.jpg,apple,pomegranate,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Lemon/IMG20200728191433.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729173530.jpg,lime,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Orange_Bad/IMG20200728190202.jpg,orange,orange,bad,mixed,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Banana/IMG20200729190103.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172116.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130515.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Pomegranate_Good/IMG20200728125615.jpg,pomegranate,pomegranate,good,mixed,Model misclassification; review original image and annotation.
+data/Good Quality_Fruits/Apple_Good/20190809_165907.jpg,apple,pomegranate,good,good,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172556.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Pomegranate_Bad/IMG20200728182541.jpg,pomegranate,apple,bad,good,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728183114_01.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200728131326.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200729183132.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200729183113.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728125249.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728125232.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Banana_Bad/IMG20200729190308.jpg,banana,banana,bad,mixed,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Orange/IMG20200728190351.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Guava_Bad/IMG20200728185310.jpg,guava,guava,bad,mixed,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Guava/IMG20200728131949.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200728190342_01.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200728131829.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172124_01.jpg,lime,lime,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Guava/IMG20200728131930.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Lime_Bad/IMG_20190923_183859.jpg,lime,guava,bad,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728183110_01.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200729172928.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130340.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Banana_Good/IMG20200730132040.jpg,banana,banana,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172548.jpg,lime,lime,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Orange/IMG20200729175018.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Apple_Good/IMG20200728174421.jpg,apple,apple,good,bad,Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_171757.jpg,apple,pomegranate,bad,bad,Model misclassification; review original image and annotation.
+data/Good Quality_Fruits/Apple_Good/IMG20200728174626.jpg,apple,apple,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Orange/IMG20200728131114.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Orange_Good/IMG20200729173916.jpg,orange,lime,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Guava/IMG20200728131850.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200728131833.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200728131517.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130309.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130233.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200728185040_01.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200728134158.jpg,lime,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Orange/IMG20200728131120.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Banana/IMG20200729190104.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Guava/IMG20200729173253.jpg,guava,guava,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Orange_Good/IMG_20190924_151830.jpg,orange,orange,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Banana/IMG20200730132509.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175645.jpg,orange,guava,bad,bad,Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Lime_Bad/IMG_20190822_075840.jpg,lime,guava,bad,bad,Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Guava_Bad/IMG20200728185312.jpg,guava,guava,bad,mixed,Model misclassification; review original image and annotation.
+data/Good Quality_Fruits/Apple_Good/20190809_165834.jpg,apple,apple,good,bad,Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Orange_Bad/IMG_2485.JPG,orange,apple,bad,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Banana/IMG20200730132752.jpg,banana,banana,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Banana/IMG20200729183119.jpg,banana,banana,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200728190221.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Apple_Good/20190812_183003.jpg,apple,apple,good,bad,Model misclassification; review original image and annotation.
+data/Good Quality_Fruits/Apple_Good/20190809_120459.jpg,apple,orange,good,good,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728183044.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Pomegranate_Good/IMG20200728181709.jpg,pomegranate,pomegranate,good,bad,Model misclassification; review original image and annotation.
+data/Good Quality_Fruits/Apple_Good/IMG_9378.JPG,apple,apple,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728125220.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130458.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Orange/IMG20200729175019_01.jpg,orange,orange,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Apple/IMG20200728130245.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172129.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Orange_Good/IMG_1906.JPG,orange,apple,good,bad,Model misclassification; review original image and annotation.
+data/Bad Quality_Fruits/Lime_Bad/IMG_7643.JPG,lime,guava,bad,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Orange/IMG20200728190324.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Good Quality_Fruits/Orange_Good/IMG20200729173918.jpg,orange,guava,good,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Guava/IMG20200729173358.jpg,guava,guava,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Pomegranate/IMG20200728124857.jpg,pomegranate,pomegranate,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_083921.jpg,guava,banana,bad,bad,Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Banana/IMG20200730132539.jpg,banana,banana,mixed,bad,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script. Model misclassification; review original image and annotation.
+data/Mixed Quality_Fruits/Orange/IMG20200728131236.jpg,orange,orange,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130459_01.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728130013.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Apple/IMG20200728125932.jpg,apple,apple,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.
+data/Mixed Quality_Fruits/Lemon/IMG20200729172126_01.jpg,lime,lime,mixed,mixed,Manually inspect mixed-quality label scope and whether the image contains multiple fruits; no label change is made by this script.

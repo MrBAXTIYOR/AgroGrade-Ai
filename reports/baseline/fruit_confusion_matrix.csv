@@ -1,0 +1,7 @@
+,apple,banana,guava,lime,orange,pomegranate
+apple,39,0,0,0,1,5
+banana,0,45,0,0,0,0
+guava,1,1,42,1,0,0
+lime,0,0,5,40,0,0
+orange,2,0,2,1,40,0
+pomegranate,1,0,0,0,0,44

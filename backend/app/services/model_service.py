@@ -4,7 +4,8 @@ from typing import Any
 import torch
 from torch import nn
 
-from ..core.config import CHECKPOINT_PATH
+from ..core.config import CHECKPOINT_PATH, MODEL_ARCHITECTURE
+from .resnet18 import IMAGENET_MEAN, IMAGENET_STD, ResNet18MultiTask
 
 
 FRUIT_CLASSES = ["apple", "banana", "guava", "lime", "orange", "pomegranate"]
@@ -41,10 +42,15 @@ class AgroGradeCNN(nn.Module):
 
 
 class ModelService:
-    def __init__(self, checkpoint_path: Path = CHECKPOINT_PATH) -> None:
+    def __init__(
+        self,
+        checkpoint_path: Path = CHECKPOINT_PATH,
+        architecture: str = MODEL_ARCHITECTURE,
+    ) -> None:
         self.checkpoint_path = checkpoint_path
+        self.architecture = architecture
         self.device = DEVICE
-        self.model: AgroGradeCNN | None = None
+        self.model: nn.Module | None = None
         self.loaded = False
 
     def load(self) -> None:
@@ -52,7 +58,12 @@ class ModelService:
             raise FileNotFoundError(f"Model checkpoint not found: {self.checkpoint_path}")
 
         try:
-            model = AgroGradeCNN()
+            if self.architecture == "resnet18":
+                model: nn.Module = ResNet18MultiTask(pretrained=False)
+            elif self.architecture == "cnn":
+                model = AgroGradeCNN()
+            else:
+                raise ValueError(f"Unsupported model architecture: {self.architecture}")
             checkpoint = torch.load(
                 str(self.checkpoint_path),
                 map_location=self.device,
@@ -74,6 +85,10 @@ class ModelService:
             raise RuntimeError("Model is not loaded")
 
         tensor = torch.as_tensor(tensor_data, dtype=torch.float32, device=self.device)
+        if self.architecture == "resnet18":
+            mean = tensor.new_tensor(IMAGENET_MEAN).view(1, 3, 1, 1)
+            std = tensor.new_tensor(IMAGENET_STD).view(1, 3, 1, 1)
+            tensor = (tensor - mean) / std
         with torch.inference_mode():
             fruit_logits, quality_logits = self.model(tensor)
             fruit_probs = torch.softmax(fruit_logits, dim=1)[0].detach().cpu().numpy()

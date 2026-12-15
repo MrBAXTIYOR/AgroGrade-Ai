@@ -1,5 +1,7 @@
+import csv
 from io import BytesIO
 
+import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 from PIL import Image
@@ -7,9 +9,11 @@ import torch
 
 from app.core.config import CHECKPOINT_PATH
 from app.core.config import _read_threshold
+from app.core.config import PROJECT_ROOT
 from app.main import app
 from app.services import model_service as model_service_module
 from app.services.model_service import ModelService
+from app.services.resnet18 import IMAGENET_MEAN, IMAGENET_STD
 from app.services.preprocessing import preprocess_image
 
 
@@ -66,6 +70,33 @@ def test_valid_image_prediction(client):
     )
 
 
+def test_real_validation_image_api_predictions_for_each_fruit(client):
+    examples = {}
+    manifest_path = PROJECT_ROOT / "data" / "splits" / "validation.csv"
+    with manifest_path.open(newline="", encoding="utf-8") as manifest:
+        for row in csv.DictReader(manifest):
+            examples.setdefault(row["fruit"], PROJECT_ROOT / row["image_path"])
+
+    assert set(examples) == {
+        "apple", "banana", "guava", "lime", "orange", "pomegranate"
+    }
+    for image_path in examples.values():
+        response = client.post(
+            "/api/v1/predict",
+            files={"file": (image_path.name, image_path.read_bytes(), "image/jpeg")},
+        )
+        assert response.status_code == 200
+        body = response.json()
+        assert body["success"] is True
+        assert set(body["prediction"]) == {"fruit", "quality"}
+        assert set(body["prediction"]["fruit"]["probabilities"]) == {
+            "apple", "banana", "guava", "lime", "orange", "pomegranate"
+        }
+        assert set(body["prediction"]["quality"]["probabilities"]) == {
+            "good", "mixed", "bad"
+        }
+
+
 def test_empty_upload(client):
     response = client.post(
         "/api/v1/predict",
@@ -112,6 +143,36 @@ def test_cpu_fallback_loads_checkpoint(monkeypatch):
     assert prediction["fruit"]["label"] in {
         "apple", "banana", "guava", "lime", "orange", "pomegranate"
     }
+
+
+def test_resnet_service_applies_imagenet_normalization(monkeypatch):
+    monkeypatch.setattr(model_service_module, "DEVICE", torch.device("cpu"))
+    service = ModelService(CHECKPOINT_PATH, architecture="resnet18")
+    service.load()
+    captured = {}
+
+    def capture_input(module, inputs):
+        captured["input"] = inputs[0].detach().clone()
+
+    hook = service.model.backbone.conv1.register_forward_pre_hook(
+        capture_input
+    )
+    try:
+        service.predict(np.zeros((1, 3, 256, 256), dtype=np.float32))
+    finally:
+        hook.remove()
+
+    expected = -torch.tensor(IMAGENET_MEAN).view(1, 3, 1, 1) / torch.tensor(
+        IMAGENET_STD
+    ).view(1, 3, 1, 1)
+    assert torch.allclose(captured["input"][:, :, 0, 0], expected[:, :, 0, 0])
+
+
+def test_legacy_cnn_checkpoint_remains_loadable():
+    checkpoint = PROJECT_ROOT / "models" / "best_model.pth"
+    service = ModelService(checkpoint, architecture="cnn")
+    service.load()
+    assert isinstance(service.model, model_service_module.AgroGradeCNN)
 
 
 @pytest.mark.parametrize("value", ["not-a-number", "-0.1", "1.1", "nan", "inf"])

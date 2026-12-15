@@ -1,0 +1,784 @@
+{
+  "split_sizes_and_class_counts": {
+    "train": {
+      "rows": 1260,
+      "class_combinations": {
+        "apple/bad": 70,
+        "apple/good": 70,
+        "apple/mixed": 70,
+        "banana/bad": 70,
+        "banana/good": 70,
+        "banana/mixed": 70,
+        "guava/bad": 70,
+        "guava/good": 70,
+        "guava/mixed": 70,
+        "lime/bad": 70,
+        "lime/good": 70,
+        "lime/mixed": 70,
+        "orange/bad": 70,
+        "orange/good": 70,
+        "orange/mixed": 70,
+        "pomegranate/bad": 70,
+        "pomegranate/good": 70,
+        "pomegranate/mixed": 70
+      }
+    },
+    "validation": {
+      "rows": 270,
+      "class_combinations": {
+        "apple/bad": 15,
+        "apple/good": 15,
+        "apple/mixed": 15,
+        "banana/bad": 15,
+        "banana/good": 15,
+        "banana/mixed": 15,
+        "guava/bad": 15,
+        "guava/good": 15,
+        "guava/mixed": 15,
+        "lime/bad": 15,
+        "lime/good": 15,
+        "lime/mixed": 15,
+        "orange/bad": 15,
+        "orange/good": 15,
+        "orange/mixed": 15,
+        "pomegranate/bad": 15,
+        "pomegranate/good": 15,
+        "pomegranate/mixed": 15
+      }
+    },
+    "test": {
+      "rows": 270,
+      "class_combinations": {
+        "apple/bad": 15,
+        "apple/good": 15,
+        "apple/mixed": 15,
+        "banana/bad": 15,
+        "banana/good": 15,
+        "banana/mixed": 15,
+        "guava/bad": 15,
+        "guava/good": 15,
+        "guava/mixed": 15,
+        "lime/bad": 15,
+        "lime/good": 15,
+        "lime/mixed": 15,
+        "orange/bad": 15,
+        "orange/good": 15,
+        "orange/mixed": 15,
+        "pomegranate/bad": 15,
+        "pomegranate/good": 15,
+        "pomegranate/mixed": 15
+      }
+    }
+  },
+  "missing_files": [],
+  "folder_vs_manifest_fruit_mismatches": [],
+  "exact_duplicate_image_content_across_splits": [],
+  "near_duplicate_candidates_hamming_at_most_4": [
+    {
+      "left_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081507_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081507.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_111132.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_111133.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181921_2.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181922.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_171608.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_171609_1.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_9274.JPG",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_9276.JPG",
+      "right_split": "validation",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175718_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175709.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_111250.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_111254_1.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190824_180718_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190824_180723.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104113.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104116.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190824_175805.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190824_175804.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104156_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104159.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181938_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181937_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Pomegranate_Good/20190820_154523_26576.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Pomegranate_Good/20190820_154523.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081230_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081232_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_111355_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_111357.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190822_084610_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190822_084611.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081231.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081232_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_080934.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_080933_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 0,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_080756.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_080757.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130459.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130458.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_9215.JPG",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_9223.JPG",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190822_085107_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190822_085106.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_103913.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_103916.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175333_2.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175334.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104156_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104104_1.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104156_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104105.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104324.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104320_1.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104245.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104248.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130514.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130515.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Lime_Bad/IMG_7448.JPG",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Lime_Bad/IMG_7449.JPG",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Orange_Good/IMG_20190924_153442.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Orange_Good/IMG_20190924_153441_1.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175712.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175709.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_8530.JPG",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_8531.JPG",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181839.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181838.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Pomegranate_Good/20190820_153618.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Pomegranate_Good/20190820_153618_25868.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_103736.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_103733.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Lemon/IMG20200728191603.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Lemon/IMG20200728191602.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081226_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Guava_Bad/IMG_20190822_081232_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190824_175206.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190824_175208.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181953_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181952.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_072024.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_072026_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104324.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104320.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190824_180716_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190824_180723.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104104_1.jpg",
+      "left_split": "validation",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104159.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Lime_Bad/IMG_7423.JPG",
+      "left_split": "validation",
+      "right_path": "data/Bad Quality_Fruits/Lime_Bad/IMG_7421.JPG",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_9002.JPG",
+      "left_split": "validation",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_9005.JPG",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104105.jpg",
+      "left_split": "validation",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104159.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 2,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175332.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175334.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728183110.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728183110_01.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130513.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130515.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_9267.JPG",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_9276.JPG",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Lemon/IMG20200729172127_01.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Lemon/IMG20200729172126_01.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175705_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175709.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728183053.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728183053_01.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Lime_Bad/IMG_7225.JPG",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Lime_Bad/IMG_7222.JPG",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181551_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181549.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_071650_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_071651.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_072334.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_072337_1.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_071857_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_071900_1.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175507_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_175507.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728125231.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728125232.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190822_085104.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190822_085106.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Apple_Good/IMG_9520.JPG",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Apple_Good/IMG_9513.JPG",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728183045_01.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728183044.jpg",
+      "right_split": "validation",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728125943.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728125942.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130637.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130636_01.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130504_01.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130504.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_102701.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_102712.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Orange_Good/IMG_20190923_184456.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Orange_Good/IMG_20190923_184450.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130559_01.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130559.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181921_2.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181916.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_102700.jpg",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_102712.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_8966.JPG",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_8973.JPG",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175534_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175525_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_8969.JPG",
+      "left_split": "train",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_8973.JPG",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175533_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175525_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728125220_01.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Pomegranate/IMG20200728125218.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130558.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Apple/IMG20200728130559.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190824_181016.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190824_181006.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Lemon/IMG20200728191555.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Lemon/IMG20200728191602.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_072021_1.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Pomegranate_Bad/IMG_20190829_072026_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Mixed Quality_Fruits/Guava/IMG20200729173355_01.jpg",
+      "left_split": "train",
+      "right_path": "data/Mixed Quality_Fruits/Guava/IMG20200729173355.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_171849.jpg",
+      "left_split": "train",
+      "right_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_171845.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104320_1.jpg",
+      "left_split": "validation",
+      "right_path": "data/Good Quality_Fruits/Lime_Good/IMG_20190902_104320.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_172213_1.jpg",
+      "left_split": "validation",
+      "right_path": "data/Bad Quality_Fruits/Apple_Bad/IMG_20190910_172216_1.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175548.jpg",
+      "left_split": "validation",
+      "right_path": "data/Bad Quality_Fruits/Banana_Bad/IMG_20190910_175546.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Good Quality_Fruits/Banana_Good/IMG_9002.JPG",
+      "left_split": "validation",
+      "right_path": "data/Good Quality_Fruits/Banana_Good/IMG_9007.JPG",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    },
+    {
+      "left_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181922.jpg",
+      "left_split": "validation",
+      "right_path": "data/Bad Quality_Fruits/Orange_Bad/IMG_20190923_181916.jpg",
+      "right_split": "test",
+      "perceptual_hash_distance": 4,
+      "interpretation": "Review visually; perceptual similarity is a candidate signal, not proof of a duplicate or label error."
+    }
+  ],
+  "path_overlap_across_splits": [],
+  "note": "Folder names were used only as a consistency heuristic. FruitNet mixed folders are not interpreted as individual fruit localization labels."
+}

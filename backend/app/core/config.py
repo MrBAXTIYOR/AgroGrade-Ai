@@ -8,7 +8,21 @@ from dotenv import load_dotenv
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 load_dotenv(PROJECT_ROOT / "backend" / ".env")
 
-CHECKPOINT_PATH = PROJECT_ROOT / "models" / "best_model.pth"
+MODEL_ARCHITECTURE = os.getenv("MODEL_ARCHITECTURE", "resnet18").strip().lower()
+if MODEL_ARCHITECTURE not in {"resnet18", "cnn"}:
+    raise ValueError("MODEL_ARCHITECTURE must be either 'resnet18' or 'cnn'")
+
+default_checkpoint = (
+    "resnet18_best.pth" if MODEL_ARCHITECTURE == "resnet18" else "best_model.pth"
+)
+configured_checkpoint = os.getenv("MODEL_CHECKPOINT_PATH")
+CHECKPOINT_PATH = (
+    Path(configured_checkpoint)
+    if configured_checkpoint
+    else PROJECT_ROOT / "models" / default_checkpoint
+)
+if not CHECKPOINT_PATH.is_absolute():
+    CHECKPOINT_PATH = PROJECT_ROOT / CHECKPOINT_PATH
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024
 MAX_IMAGE_PIXELS = 40_000_000
 MAX_IMAGE_DIMENSION = 10_000
