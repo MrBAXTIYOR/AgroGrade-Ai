@@ -1,0 +1,75 @@
+{
+  "model_checkpoint": "models\\best_model.pth",
+  "device": "cuda",
+  "ece_bins": 15,
+  "deployment": "Temperature scaling is not applied automatically by the API.",
+  "fruit": {
+    "temperature_fitted_on": "validation",
+    "temperature": 0.8164374828338623,
+    "validation": {
+      "original_softmax": {
+        "accuracy": 0.7444444298744202,
+        "negative_log_likelihood": 0.6810070276260376,
+        "multiclass_brier_score": 0.3427780568599701,
+        "expected_calibration_error": 0.059569522738456726
+      },
+      "temperature_scaled": {
+        "accuracy": 0.7444444298744202,
+        "negative_log_likelihood": 0.6694256067276001,
+        "multiclass_brier_score": 0.3366682231426239,
+        "expected_calibration_error": 0.04412016272544861
+      }
+    },
+    "accepted_candidate": true,
+    "test_final_evaluation": {
+      "original_softmax": {
+        "accuracy": 0.6703703999519348,
+        "negative_log_likelihood": 0.8452503085136414,
+        "multiclass_brier_score": 0.41246458888053894,
+        "expected_calibration_error": 0.06531745195388794
+      },
+      "temperature_scaled": {
+        "accuracy": 0.6703703999519348,
+        "negative_log_likelihood": 0.8635693192481995,
+        "multiclass_brier_score": 0.4155416190624237,
+        "expected_calibration_error": 0.072598397731781
+      },
+      "all_calibration_metrics_improved": false
+    }
+  },
+  "quality": {
+    "temperature_fitted_on": "validation",
+    "temperature": 1.0758734941482544,
+    "validation": {
+      "original_softmax": {
+        "accuracy": 0.8407407402992249,
+        "negative_log_likelihood": 0.39832913875579834,
+        "multiclass_brier_score": 0.21523496508598328,
+        "expected_calibration_error": 0.03707895800471306
+      },
+      "temperature_scaled": {
+        "accuracy": 0.8407407402992249,
+        "negative_log_likelihood": 0.39712995290756226,
+        "multiclass_brier_score": 0.21471118927001953,
+        "expected_calibration_error": 0.03650575876235962
+      }
+    },
+    "accepted_candidate": true,
+    "test_final_evaluation": {
+      "original_softmax": {
+        "accuracy": 0.8925926089286804,
+        "negative_log_likelihood": 0.3275217115879059,
+        "multiclass_brier_score": 0.16883260011672974,
+        "expected_calibration_error": 0.05117146298289299
+      },
+      "temperature_scaled": {
+        "accuracy": 0.8925926089286804,
+        "negative_log_likelihood": 0.33164021372795105,
+        "multiclass_brier_score": 0.17100931704044342,
+        "expected_calibration_error": 0.0680345967411995
+      },
+      "all_calibration_metrics_improved": false
+    }
+  },
+  "overall_calibration_candidate_accepted": true
+}

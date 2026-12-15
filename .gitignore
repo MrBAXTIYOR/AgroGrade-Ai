@@ -1,0 +1,33 @@
+@'
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+
+# Dataset - original images and splits
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS and IDE
+.DS_Store
+.idea/
+.vscode/
+'@ | Set-Content .gitignore
