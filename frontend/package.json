@@ -11,11 +11,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@gradio/client": "^2.9.0",
     "@vitejs/plugin-react": "^5.1.1",
-    "vite": "^7.2.4",
-    "typescript": "~5.9.3",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",

@@ -1,45 +1,99 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { Client, handle_file } from "@gradio/client";
 import { predictImage } from "./predictionService";
 import { makePrediction } from "../test/fixtures";
 
+vi.mock("@gradio/client", () => ({
+  Client: {
+    connect: vi.fn(),
+  },
+  handle_file: vi.fn((file: File) => ({
+    testFileName: file.name,
+  })),
+}));
+
+const mockClient = {
+  predict: vi.fn(),
+};
+
+beforeEach(() => {
+  vi.clearAllMocks();
+
+  vi.mocked(Client.connect).mockResolvedValue(
+    mockClient as never,
+  );
+
+  mockClient.predict.mockResolvedValue({
+    data: [makePrediction()],
+  });
+});
+
 describe("predictImage", () => {
-  afterEach(() => {
-    vi.unstubAllGlobals();
-  });
-
-  it("posts the file as multipart FormData and parses the API response", async () => {
-    const responseBody = makePrediction();
-    const fetchMock = vi.fn().mockResolvedValue({
-      ok: true,
-      json: async () => responseBody,
-    });
-    vi.stubGlobal("fetch", fetchMock);
-    const file = new File(["image"], "fruit.jpg", { type: "image/jpeg" });
-
-    await expect(predictImage(file)).resolves.toEqual(responseBody);
-    expect(fetchMock).toHaveBeenCalledWith(
-      "http://127.0.0.1:8010/api/v1/predict",
-      expect.objectContaining({ method: "POST" }),
+  it("sends an image to the Hugging Face Space", async () => {
+    const file = new File(
+      ["image"],
+      "fruit.jpg",
+      { type: "image/jpeg" },
     );
-    const request = fetchMock.mock.calls[0][1] as RequestInit;
-    expect(request.body).toBeInstanceOf(FormData);
-    expect((request.body as FormData).get("file")).toEqual(file);
+
+    const expected = makePrediction();
+
+    mockClient.predict.mockResolvedValueOnce({
+      data: [expected],
+    });
+
+    await expect(predictImage(file)).resolves.toEqual(expected);
+
+    expect(Client.connect).toHaveBeenCalledWith(
+      "baxtiyorjan3/AgrogradeAi",
+    );
+
+    expect(handle_file).toHaveBeenCalledWith(file);
+
+    expect(mockClient.predict).toHaveBeenCalledWith(
+      "/predict",
+      [{ testFileName: "fruit.jpg" }],
+    );
   });
 
-  it("surfaces API errors", async () => {
-    vi.stubGlobal("fetch", vi.fn().mockResolvedValue({
-      ok: false,
-      json: async () => ({ detail: "Invalid or corrupted image" }),
-    }));
-    await expect(
-      predictImage(new File(["x"], "bad.jpg", { type: "image/jpeg" })),
-    ).rejects.toThrow("Invalid or corrupted image");
+  it("rejects unsupported image formats", async () => {
+    const file = new File(
+      ["text"],
+      "image.gif",
+      { type: "image/gif" },
+    );
+
+    await expect(predictImage(file)).rejects.toThrow(
+      "Please upload a JPG, PNG, or WebP image.",
+    );
   });
 
-  it("preserves network errors", async () => {
-    vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new Error("Network unavailable")));
-    await expect(
-      predictImage(new File(["x"], "fruit.jpg", { type: "image/jpeg" })),
-    ).rejects.toThrow("Network unavailable");
+  it("rejects images larger than 10 MB", async () => {
+    const file = new File(
+      [new Uint8Array(10 * 1024 * 1024 + 1)],
+      "large.jpg",
+      { type: "image/jpeg" },
+    );
+
+    await expect(predictImage(file)).rejects.toThrow(
+      "Image must not exceed 10 MB.",
+    );
+  });
+
+  it("surfaces prediction errors", async () => {
+    mockClient.predict.mockRejectedValueOnce(
+      new Error("Prediction failed"),
+    );
+
+    const file = new File(
+      ["image"],
+      "fruit.jpg",
+      { type: "image/jpeg" },
+    );
+
+    await expect(predictImage(file)).rejects.toThrow(
+      "Prediction failed",
+    );
   });
 });
